@@ -5,7 +5,8 @@ import {AuthenticationError, ConflictError, NotFoundError} from "../../common/er
 import {getOrThrowEnvKey} from "../../config/config.js";
 
 export const signUp = async (payload) => {
-    const user  = await userService.getUserByEmail(payload.email);
+    const { email, username } = payload;
+    const user  = await userService.getUserByEmailOrUsername({ email, username  });
     if(user) throw new ConflictError('This email has been taken');
     const {password, ...details } = await userService.createUser(payload);
     return details;

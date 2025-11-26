@@ -23,8 +23,21 @@ export const getUserByEmail = async (email) => {
     return user;
 }
 
+export const getUserByUsername = async (username) => {
+    const user = await User.findOne({ username });
+    return user;
+}
+
+export const getUserByEmailOrUsername = async ({ email, username }) => {
+    return await User.findOne({ email, username });
+}
+
 export const getUserById = async (id) => {
     const user = await User.findById(id);
     if(!user) return null;
     return user;
+}
+
+export const getUsersByUsername = async (usernames) => {
+    
 }

@@ -1,0 +1,5 @@
+We will need to store messages.
+We wil need to store users. ✅
+We will need to store information about group chats.
+We will need to know who is online and who is not (this feature will come on Friday when we implement the real-time functionality)
+We also need to give feedback in real-time for messages and notifications. 

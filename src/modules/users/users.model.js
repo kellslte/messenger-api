@@ -5,6 +5,11 @@ const usersSchema = new Schema({
         type: String,
         required: true
     },
+    usernane: {
+        type: String,
+        required: true,
+        unique: true
+    },
     email: {
         type: String,
         required: true,
